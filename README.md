@@ -98,6 +98,8 @@ ip addr replace 192.227.4.161/30 dev eth7
 ip addr replace 192.227.4.105/30 dev eth8
 ```
 
+<img width="456" height="122" alt="Gendou" src="https://github.com/user-attachments/assets/07418184-6232-4618-8b28-837d4215f110" />
+
 ### Yui
 ```bash
 #!/bin/sh
@@ -110,6 +112,8 @@ ip addr replace 192.227.4.121/30 dev eth3
 ip addr replace 192.227.3.1/25 dev eth4
 ```
 
+<img width="460" height="81" alt="Yui" src="https://github.com/user-attachments/assets/8876ebe0-53df-4b72-b98f-bc4e0272b454" />
+
 ### Shinji
 ```bash
 #!/bin/sh
@@ -118,6 +122,8 @@ for i in $(ls /sys/class/net | grep eth); do ip link set dev $i up; done
 ip addr replace 192.227.4.114/30 dev eth0
 ip addr replace 192.227.4.1/27 dev eth1
 ```
+
+<img width="454" height="45" alt="Shinji" src="https://github.com/user-attachments/assets/2c11ffab-29f0-4f12-8d3a-2736dce81d92" />
 
 ### Rei
 ```bash
@@ -128,6 +134,8 @@ ip addr replace 192.227.4.118/30 dev eth0
 ip addr replace 192.227.0.1/23 dev eth1
 ```
 
+<img width="458" height="44" alt="Rei" src="https://github.com/user-attachments/assets/a66408cc-567b-4782-b105-80af2dba303a" />
+
 ### Mari
 ```bash
 #!/bin/sh
@@ -136,6 +144,8 @@ for i in $(ls /sys/class/net | grep eth); do ip link set dev $i up; done
 ip addr replace 192.227.4.122/30 dev eth0
 ip addr replace 192.227.4.33/28 dev eth1
 ```
+
+<img width="457" height="44" alt="Mari" src="https://github.com/user-attachments/assets/0fd18bc9-bc70-41e9-8217-0d89f5937d85" />
 
 ### Hikari
 ```bash
@@ -147,6 +157,8 @@ ip addr replace 192.227.4.129/30 dev eth1
 ip addr replace 192.227.2.1/24 dev eth2
 ```
 
+<img width="456" height="54" alt="Hikari" src="https://github.com/user-attachments/assets/a4cf8c1b-d090-4384-b267-7f03f6445f5d" />
+
 ### Kaworu
 ```bash
 #!/bin/sh
@@ -155,6 +167,8 @@ for i in $(ls /sys/class/net | grep eth); do ip link set dev $i up; done
 ip addr replace 192.227.4.130/30 dev eth0
 ip addr replace 192.227.3.225/27 dev eth1
 ```
+
+<img width="458" height="45" alt="Kaworu" src="https://github.com/user-attachments/assets/36c21398-7b35-41b7-8d41-311aae2a0021" />
 
 ### Asuka
 ```bash
@@ -167,6 +181,8 @@ ip addr replace 192.227.4.141/30 dev eth2
 ip addr replace 192.227.4.97/30 dev eth3
 ```
 
+<img width="459" height="68" alt="Asuka" src="https://github.com/user-attachments/assets/f5e79267-1017-47f5-b508-bff5d266ea42" />
+
 ### Kensuke
 ```bash
 #!/bin/sh
@@ -175,6 +191,8 @@ for i in $(ls /sys/class/net | grep eth); do ip link set dev $i up; done
 ip addr replace 192.227.4.138/30 dev eth0
 ip addr replace 192.227.3.129/26 dev eth1
 ```
+
+<img width="462" height="45" alt="Kensuke" src="https://github.com/user-attachments/assets/a3177172-f195-479f-91be-2fb9be23df4d" />
 
 ### Ritsuko
 ```bash
@@ -185,6 +203,8 @@ ip addr replace 192.227.4.142/30 dev eth0
 ip addr replace 192.227.4.49/29 dev eth1
 ```
 
+<img width="454" height="45" alt="Ritsuko" src="https://github.com/user-attachments/assets/e02153ac-883f-4abe-8f36-48396f7f77b8" />
+
 ### Kaji
 ```bash
 #!/bin/sh
@@ -194,6 +214,8 @@ ip addr replace 192.227.4.146/30 dev eth0
 ip addr replace 192.227.4.101/30 dev eth1
 ```
 
+<img width="464" height="70" alt="Kaji" src="https://github.com/user-attachments/assets/bf350e77-4140-4ec0-9991-ad8f7ba98a2c" />
+
 ### Misato
 ```bash
 #!/bin/sh
@@ -202,6 +224,8 @@ for i in $(ls /sys/class/net | grep eth); do ip link set dev $i up; done
 ip addr replace 192.227.4.150/30 dev eth0
 ip addr replace 192.227.4.65/29 dev eth1
 ```
+
+<img width="458" height="44" alt="Misato" src="https://github.com/user-attachments/assets/5368adc2-0fa8-4bb1-ac84-b4c5f4655a90" />
 
 ### Shigeru
 ```bash
@@ -213,6 +237,8 @@ ip addr replace 192.227.4.157/30 dev eth1
 ip addr replace 192.227.4.81/29 dev eth2
 ```
 
+<img width="449" height="56" alt="Shigeru" src="https://github.com/user-attachments/assets/b806eea4-1bba-489f-bf05-bd3e24fc96fb" />
+
 ### Makoto
 ```bash
 #!/bin/sh
@@ -221,6 +247,8 @@ for i in $(ls /sys/class/net | grep eth); do ip link set dev $i up; done
 ip addr replace 192.227.4.158/30 dev eth0
 ip addr replace 192.227.4.89/29 dev eth1
 ```
+
+<img width="458" height="44" alt="Makoto" src="https://github.com/user-attachments/assets/6459d860-a15c-4ef7-a1ba-5660de8aacd6" />
 
 ### Fuyutsuki
 ```bash
@@ -233,6 +261,8 @@ ip addr replace 192.227.4.169/30 dev eth2
 ip addr replace 192.227.4.57/29 dev eth3
 ```
 
+<img width="452" height="67" alt="Fuyutsuki" src="https://github.com/user-attachments/assets/cab4cfde-aeb5-4a68-b2d6-7502e40518d1" />
+
 ### Toji
 ```bash
 #!/bin/sh
@@ -241,6 +271,8 @@ for i in $(ls /sys/class/net | grep eth); do ip link set dev $i up; done
 ip addr replace 192.227.4.166/30 dev eth0
 ip addr replace 192.227.4.73/29 dev eth1
 ```
+
+<img width="455" height="45" alt="Toji" src="https://github.com/user-attachments/assets/dee40a2d-47c1-4648-a83e-1763c07bb429" />
 
 ### Maya
 ```bash
@@ -251,7 +283,7 @@ ip addr replace 192.227.4.170/30 dev eth0
 ip addr replace 192.227.3.193/27 dev eth1
 ```
 
-ss tiap router ip br
+<img width="455" height="43" alt="Maya" src="https://github.com/user-attachments/assets/0c94122a-651c-469e-8457-2b5f73faf7cd" />
 
 ### Pengujian
 
