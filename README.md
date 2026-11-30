@@ -293,32 +293,44 @@ ping -c2 192.227.4.110; ping -c2 192.227.4.126; ping -c2 192.227.4.134
 ping -c2 192.227.4.146; ping -c2 192.227.4.150; ping -c2 192.227.4.154; ping -c2 192.227.4.162
 ```
 
+<img width="413" height="439" alt="gendou1" src="https://github.com/user-attachments/assets/e0557819-800c-4103-b329-ccf0a7476262" />
+
+<img width="386" height="175" alt="gendou2" src="https://github.com/user-attachments/assets/35f8f1f8-e4ec-47fe-a2c0-f353ccf15ef3" />
+
 - Yui
 ```
 ping -c2 192.227.4.114; ping -c2 192.227.4.118; ping -c2 192.227.4.122
 ```
+
+<img width="383" height="266" alt="yui" src="https://github.com/user-attachments/assets/5960bbf3-1002-440f-9c5a-002d0645622c" />
 
 - Hikari
 ```
 ping -c2 192.227.4.130
 ```
 
+<img width="375" height="88" alt="hikari" src="https://github.com/user-attachments/assets/3df9a54e-bc5e-4c1c-af18-2d2db76149eb" />
+
 - Asuka
 ```
 ping -c2 192.227.4.138; ping -c2 192.227.4.142
 ```
+
+<img width="382" height="177" alt="asuka" src="https://github.com/user-attachments/assets/f42a6329-34e1-4032-9c47-9ada79371f9c" />
 
 - Shigeru
 ```
 ping -c2 192.227.4.158
 ```
 
+<img width="376" height="90" alt="shigeru" src="https://github.com/user-attachments/assets/a5f8bd55-c42a-4a86-8609-95c57b1fff3c" />
+
 - Fuyutsuki
 ```
 ping -c2 192.227.4.166; ping -c2 192.227.4.170
 ```
-ss tiap uji ping
 
+<img width="378" height="177" alt="fuyutsuki" src="https://github.com/user-attachments/assets/32d5db26-0479-4dbc-bed5-aa507a1d50bf" />
 
 **Kendala: DHCP di Gendou**
 
@@ -478,13 +490,29 @@ ip route replace default via 192.227.4.169
 ```
 
 **Pengujian**
-- `ip route` pada Gendo (semua rute statis termasuk hasil summarization)
+- `ip route` pada Gendo
+
+  <img width="414" height="362" alt="3 6-ipRouteGendou" src="https://github.com/user-attachments/assets/7eddb404-671a-4086-9080-b51e62924c7d" />
+
 - `ip route` Yui
+
+  <img width="409" height="110" alt="yui" src="https://github.com/user-attachments/assets/ca39abb4-6952-45b6-b455-7567a6a68ca1" />
+
 - `ip route` Hikari
+
+  <img width="412" height="68" alt="hikari" src="https://github.com/user-attachments/assets/54449547-6ba3-4772-bd4c-be83097923e0" />
+  
 - `ip route` Asuka
+
+  <img width="405" height="88" alt="asuka" src="https://github.com/user-attachments/assets/c6088e25-4da2-4300-95a3-e546585c3fb4" />
+  
 - `ip route` Shigeru
+
+  <img width="406" height="69" alt="shigeru" src="https://github.com/user-attachments/assets/4876f4e0-172e-42f0-a01a-807036c7a59e" />
+  
 - `ip route` Fuyutsuki
-ss tiap ip route 
+
+  <img width="405" height="91" alt="fuyutsuki" src="https://github.com/user-attachments/assets/26809a39-8099-4613-8785-12fa22547e18" />
 
 **IP sementara untuk node uji**
 Untuk soal 3 sampai 5, node uji diberi IP manual dulu (IP permanen dibuat di soal 6), misalnya Armisael `192.227.4.83/29` gateway `.81`, Lilith `192.227.4.74/29` gateway `.73`, Sachiel `192.227.3.130/26` gateway `.129`, Comm-Net `192.227.2.2/24` gateway `.1`.
